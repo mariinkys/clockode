@@ -48,7 +48,7 @@ totp-rs = { version = "6.0.0", features = [
 ] } # TOTP Generation ...
 rfd = "0.18.0" # File System Dialogs
 secrecy = "0.10.3" # Provides us with SecretString
-uuid = "1.29.2" # Allows us to identify entries
+uuid = "1.29.3" # Allows us to identify entries
 serde = { version = "1.0.229", features = [
     "derive",
 ] } # Needed for config serializing and deserializing
@@ -60,7 +60,7 @@ image = { version = "0.25.10", default-features = false, features = [
     "rayon",
 ] } # needed for qr detection
 open = "5.4.5" # needed for opening the default browser
-notify-debouncer-full = "0.7.0"
+notify-debouncer-full = "0.8.0"
 futures = "0.3.34"
 arboard = { version = "3.7.0" } # for x11 clipboard
 raw-window-handle = "0.6.2" # also needed for clipboard
@@ -68,10 +68,10 @@ raw-window-handle = "0.6.2" # also needed for clipboard
 tracing = "0.1.44"
 tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
 
-serde_json = "1.0.154" # needed for aegis import (vault parsing)
-aes-gcm = "0.11.1" # aegis vault decryption
+serde_json = "1.0.154"                                    # needed for aegis import (vault parsing)
+aes-gcm = "0.11.1"                                        # aegis vault decryption
 scrypt = { version = "0.12.0", default-features = false } # aegis key derivation
-base64 = "0.23.1" # aegis vault payload
+base64 = "0.23.1"                                         # aegis vault payload
 
 # camera backend for non-flatpak builds
 nokhwa = { version = "0.10.11", optional = true, features = ["input-native"] }
@@ -80,7 +80,10 @@ nokhwa = { version = "0.10.11", optional = true, features = ["input-native"] }
 gstreamer = { version = "0.25.4", optional = true }
 gstreamer-app = { version = "0.25.2", optional = true }
 gstreamer-video = { version = "0.25.4", optional = true }
-ashpd = { version = "0.14.0", default-features = false, features = ["tokio", "camera"], optional = true }
+ashpd = { version = "0.14.3", default-features = false, features = [
+    "tokio",
+    "camera",
+], optional = true }
 smithay-clipboard = { version = "0.7.3" } # for wayland clipboard (does not depend on flatpak feature)
 
 
