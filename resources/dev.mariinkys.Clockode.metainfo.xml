@@ -83,6 +83,11 @@
     </keywords>
 
     <releases>
+        <release version="0.4.1" date="2026-12-16">
+            <description>
+                <p>Updated dependencies</p>
+            </description>
+        </release>
         <release version="0.4.0" date="2026-10-17">
             <description>
                 <p>Multiplatform support</p>
