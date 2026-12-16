@@ -101,7 +101,7 @@ jobs:
   macos:
     name: macOS (Apple Silicon)
     needs: check
-    runs-on: macos-14 # arm64 runner
+    runs-on: macos-15 # arm64 runner
     steps:
       - uses: actions/checkout@v5
       - uses: dtolnay/rust-toolchain@stable
